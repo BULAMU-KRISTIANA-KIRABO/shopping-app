@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ShopEasy - Home</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- NAVIGATION BAR -->
+  <nav>
+    <h1>ShopEasy</h1>
+    <div>
+      <a href="index.html">Home</a>
+      <a href="cart.html">Cart (<span id="cart-count">0</span>)</a>
+      <a href="checkout.html">Checkout</a>
+    </div>
+  </nav>
+
+  <!-- HERO BANNER -->
+  <div class="hero">
+    <h2>Welcome to ShopEasy</h2>
+    <p>Find great deals on Electronics, Fashion, Books and more!</p>
+  </div>
+
+  <!-- SEARCH BAR -->
+  <div class="search-area">
+    <input type="text" id="search-input" placeholder="Search for a product..." />
+  </div>
+
+  <!-- FILTER BUTTONS -->
+  <div class="filter-area">
+    <button class="filter-btn" id="btn-all">All</button>
+    <button class="filter-btn" id="btn-electronics">Electronics</button>
+    <button class="filter-btn" id="btn-fashion">Fashion</button>
+    <button class="filter-btn" id="btn-books">Books</button>
+    <button class="filter-btn" id="btn-home">Home</button>
+  </div>
+
+  <!-- PRODUCT CARDS GO HERE (filled by JavaScript) -->
+  <div id="product-grid"></div>
+
+  <!-- Message shown when no products match search -->
+  <p id="no-results" style="display:none; text-align:center; color:gray; margin:30px;">
+    No products found.
+  </p>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>ShopEasy &copy; 2025 - Makerere University Business School</p>
+  </footer>
+
+  <!-- JAVASCRIPT FILE -->
+  <script src="js/script.js"></script>
+
+</body>
+</html>
